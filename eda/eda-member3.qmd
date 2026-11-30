@@ -1,5 +1,43 @@
 ---
-title: "Member 3 First Name & Last Name Initial"
+title: "AnnaLies V"
 ---
 
-Your exploratory data analysis of the team datasets go here.
+```{r}
+library(tidyverse)
+#Loading in the datasets
+#Where do people get their news
+mediatypes <- read.csv("Comp 112 Data - Sheet1 copy.csv")
+head(mediatypes)
+
+#How often do people use social media to get their news (Pew Research Center)
+smrates <- read.csv("smrates - Sheet1 copy.csv")
+head(smrates)
+
+
+#What % of people use social media to get their news by demographic (Pew Research Center)
+demrates <- read.csv("demrates - Sheet1 copy.csv")
+head(demrates)
+```
+
+```{r}
+#Focusing on media types
+
+
+str(mediatypes)
+
+tidymtypes <- mediatypes %>%
+  select(Year, Social...video.networks)
+
+head(tidymtypes)
+
+tidymtypes %>%
+  mutate(pct = parse_number(Social...video.networks)) %>%
+  ggplot(aes(x = Year, y = pct)) +
+  geom_line() +
+  geom_point() +
+  theme_minimal()
+```
+> Looking at this data, there is a peak around 2022 in using social media as a news sources. Since then rates have gone down. With a small increase recently.
+
+
+
