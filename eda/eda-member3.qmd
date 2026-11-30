@@ -30,6 +30,14 @@ tidymtypes <- mediatypes %>%
 
 head(tidymtypes)
 
-  
+tidymtypes %>%
+  mutate(pct = parse_number(Social...video.networks)) %>%
+  ggplot(aes(x = Year, y = pct)) +
+  geom_line() +
+  geom_point() +
+  theme_minimal()
 ```
-> Looking at this data, there is a peak around 2022 in using social media as a news sources. Since then rates have gone down. 
+> Looking at this data, there is a peak around 2022 in using social media as a news sources. Since then rates have gone down. With a small increase recently.
+
+
+
