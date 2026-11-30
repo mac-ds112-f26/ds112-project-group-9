@@ -41,7 +41,15 @@ demrates |>
     values_to = "Percentage"
   ) |>
   ggplot(aes(x = Platform, y = Percentage)) +
-  geom_col()
+  geom_col() +
+  labs(
+    title = "Usage Across Platforms ",
+    subtitle = "What percentage of people use inta, facebook and YouTube?",
+    x = "Platform",
+    y = NULL,
+    caption = "Created by Lillie & Anna-Lies"
+  ) +
+  theme_minimal()
 ```
 
 ::: {.callout-note title="Reflection"}
