@@ -5,7 +5,8 @@ title: "Report"
 Your report goes here.
 
 ```{r}
-mediatypes <- read.csv("appx/Sheet1.csv")
+library(tidyverse)
+mediatypes<- read.csv("appx/Sheet1.csv")
 head(mediatypes)
 
 str(mediatypes)
@@ -20,13 +21,18 @@ tidymtypes %>%
   ggplot(aes(x = Year, y = pct)) +
   geom_line() +
   geom_point() +
-  labs(title = "Rates of Social Media as News Source Over Time" +
-      y = "Percent of People Using Social Media as News" +
-      x = "Year")
+  labs(title = "Rates of Social Media as News Source Over Time",
+       subtitle = "In 2022 the most people used social media as a news sources. Since then rates have declined.",
+      y = "Percent of People Using Social Media as News",
+      x = "Year",
+      caption = "Anna-Lies Voorham & Lillie Perez, November 2026, Data From Pew Research Center") +
   theme_minimal()
 ```
 
 ```{r}
+demrates <- read.csv("appx/demrates.csv")
+
+
 demrates |>
   pivot_longer(
     cols = Facebook:Instagram,
@@ -34,5 +40,13 @@ demrates |>
     values_to = "Percentage"
   ) |>
   ggplot(aes(x = Platform, y = Percentage)) +
-  geom_col()
+  geom_col() +
+  labs(
+    title = "Usage Across Platforms ",
+    subtitle = "What percentage of people use inta, facebook and YouTube?",
+    x = "Platform",
+    y = NULL,
+    caption = "Created by Lillie & Anna-Lies, November 2026, Data From Pew Research Center"
+  ) +
+  theme_minimal()
 ```
