@@ -5,6 +5,34 @@ title: "Report"
 Your report goes here.
 
 ```{r}
-# a test code chunk
+mediatypes <- read.csv("appx/Sheet1.csv")
+head(mediatypes)
+
+str(mediatypes)
+
+tidymtypes <- mediatypes %>%
+  select(Year, Social...video.networks)
+
+head(tidymtypes)
+
+tidymtypes %>%
+  mutate(pct = parse_number(Social...video.networks)) %>%
+  ggplot(aes(x = Year, y = pct)) +
+  geom_line() +
+  geom_point() +
+  labs(title = "Rates of Social Media as News Source Over Time" +
+      y = "Percent of People Using Social Media as News" +
+      x = "Year")
+  theme_minimal()
 ```
 
+```{r}
+demrates |>
+  pivot_longer(
+    cols = Facebook:Instagram,
+    names_to = "Platform",
+    values_to = "Percentage"
+  ) |>
+  ggplot(aes(x = Platform, y = Percentage)) +
+  geom_col()
+```
