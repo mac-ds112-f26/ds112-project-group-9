@@ -31,19 +31,30 @@ tidymtypes %>%
 
 ```{r}
 demrates <- read.csv("appx/demrates.csv")
+ 
+head(demrates)
+#demrates%>%
+ # rename(demo = X)%>%
+  #filter (demo %in% c("Men", "Women", "Ages 18-29", "30-49" , "50-64", "65+"))%>%
+  #pivot_longer(demo, names_to = "demo", values_to = "demo", values_drop_na = FALSE) %>%
+ # head(10)
+  #ggplot(aes(x = demo))+
+  #geom_bar()
+```
 
-
+```{R}
 demrates |>
   pivot_longer(
     cols = Facebook:Instagram,
     names_to = "Platform",
     values_to = "Percentage"
   ) |>
-  ggplot(aes(x = Platform, y = Percentage)) +
+  filter (X %in% c("Men", "Women"))%>%
+  ggplot(aes(x = Platform, y = Percentage, fill = X)) +
   geom_col() +
   labs(
     title = "Usage Across Platforms ",
-    subtitle = "What percentage of people use inta, facebook and YouTube?",
+    subtitle = "What percentage of people use Instagram, Facebook and YouTube?",
     x = "Platform",
     y = NULL,
     caption = "Created by Lillie & Anna-Lies, November 2026, Data From Pew Research Center"
