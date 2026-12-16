@@ -3,7 +3,7 @@ title: "Report"
 ---
 # Video Report
 
-[Link To Video](https://docs.google.com/videos/d/1j7hl7Hm1eDHLb2aY2qL0fsY8OBO4DIlxmQK2HlPS_wQ/play?usp=sharing)
+{{< video ProjectVid.mp4>}}
 
 # Why does this matter? 
 
