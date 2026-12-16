@@ -1,10 +1,17 @@
 ---
 title: "Report"
 ---
+# Video Report
 
-Your report goes here.
+[Link To Video](https://docs.google.com/videos/d/1j7hl7Hm1eDHLb2aY2qL0fsY8OBO4DIlxmQK2HlPS_wQ/play?usp=sharing)
+
+# Why does this matter? 
+
+> Most frequently, Social media is packaged as short-term content meant to spark emotions rather than retain factual information. Because people go to their apps to find out what's happening in the world, they are less likely to seek out more information after viewing short posts, since social media is already used as a channel for information across all subjects and interests. While skimming through a political feed, users may think they already know enough after browsing for a while and not seek answers. This results in less objective political knowledge overall. Short-term content may grab a user's attention, but it may not improve information retention. Even if users do retain the information, the low barrier to entry for social media content means it may not always be factually accurate.
+
 
 ```{r}
+#| output: false
 library(tidyverse)
 mediatypes<- read.csv("appx/Sheet1.csv")
 head(mediatypes)
@@ -16,20 +23,54 @@ tidymtypes <- mediatypes %>%
 
 head(tidymtypes)
 
+demrates <- read_csv("appx/demrates.csv")
+```
+## Plot #1:Usage Across Albums
+```{R}
+
+demrates |>
+  pivot_longer(
+    cols = Facebook:Instagram,
+    names_to = "Platform",
+    values_to = "Percentage"
+  ) |>
+  filter (...1 %in% c("Men", "Women"))%>%
+  ggplot(aes(x = Platform, y = Percentage, fill = ...1)) +
+  geom_col() +
+  labs(
+   title = "Usage Across Platforms ",
+   subtitle = "What percentage of people use Instagram, Facebook and YouTube?",
+    x = "Platform",
+    y = NULL,
+    fill = "Gender",
+    caption = "Created by Lillie & Anna-Lies, November 2026, Data From Pew Research Center"
+  ) +
+  theme_minimal()
+```
+
+>This graph tells us the amount of usage across three platforms. Facebook, Instagram, and Youtube. As we can see from the graph, Facebook has the most usage, and instagram the least. We hypothesis this because Facebook has been around for a longer period of time, while Instagram has existed the shortest. This can tell us where people turn to to get their news. 
+
+# Plot #2: Usage Overtime
+
+```{r}
 tidymtypes %>%
   mutate(pct = parse_number(Social...video.networks)) %>%
   ggplot(aes(x = Year, y = pct)) +
   geom_line() +
   geom_point() +
-  labs(title = "Rates of Social Media as News Source Over Time",
-       subtitle = "In 2022 the most people used social media as a news sources. Since then rates have declined.",
+  labs(
       y = "Percent of People Using Social Media as News",
       x = "Year",
-      caption = "Anna-Lies Voorham & Lillie Perez, November 2026, Data From Pew Research Center") +
+      title = "Rates of Social Media as News Source Over Time",
+       subtitle = "In 2022 the most people used social media as a news sources. Since then rates have declined.",
+         caption = "Anna-Lies Voorham & Lillie Perez, November 2026, Data From Pew Research Center") +
   theme_minimal()
 ```
 
+
+
 ```{r}
+#| output: false
 demrates <- read.csv("appx/demrates.csv")
  
 head(demrates)
@@ -42,22 +83,55 @@ head(demrates)
   #geom_bar()
 ```
 
-```{R}
-demrates |>
-  pivot_longer(
-    cols = Facebook:Instagram,
-    names_to = "Platform",
-    values_to = "Percentage"
-  ) |>
-  filter (X %in% c("Men", "Women"))%>%
-  ggplot(aes(x = Platform, y = Percentage, fill = X)) +
-  geom_col() +
+
+```{r}
+library(plotly)
+library(dplyr)
+library(readr)
+library(ggplot2)
+library(plotly)
+
+p <- tidymtypes %>%
+  mutate(
+    pct = parse_number(Social...video.networks),
+    custom_note = case_when(
+      Year == 2021 ~ "Height of the pandemic. Many people on social media.",
+      Year == 2022 ~ "Peak in social media use. Likely due to US Midterm Election",
+      Year == 2023 ~ "Noticeable drop begins. Likely due to distrust in news in general.",
+      Year == 2026 ~ "Uptick. Likely due to US midterm election.",
+      TRUE ~ "Lowest usage rates" 
+    ),
+    hover_label = paste0("Year: ", Year, "<br>News share: ", pct, "%",  "<i>Note: ", custom_note, "</i>")
+  ) %>%
+  ggplot(aes(x = Year, y = pct, text = hover_label)) +
+  geom_line() +
+  geom_point() +
   labs(
-    title = "Usage Across Platforms ",
-    subtitle = "What percentage of people use Instagram, Facebook and YouTube?",
-    x = "Platform",
-    y = NULL,
-    caption = "Created by Lillie & Anna-Lies, November 2026, Data From Pew Research Center"
+    title = "Rates of Social Media as News Source Over Time",
+    subtitle = "In 2022 the most people used social media as a news sources. Since then rates have declined.",
+    y = "Percent of People Using Social Media as News",
+    x = "Year",
+    caption = "Anna-Lies Voorham & Lillie Perez, November 2026, Data From Pew Research Center"
   ) +
   theme_minimal()
+
+ggplotly(p, tooltip = "text")
 ```
+
+
+# Linear Regression
+
+
+![Table 1](figures/Screenshot 2026-12-16 at 9.36.56 AM.png)
+
+> Controlling for education, revealed a statistically significant negative relationship between the variables, shown by the (2.2e-16) P-value. The negative corelation suggests that respondents who use social media more frequently as a news source tend to score (-0.0115) lower on their political knowledge scores, after accounting for education. The coefficient means that each additional day per week of social media news consumption is associated with an estimated 0.0115-point decrease in political knowledge, holding education constant.
+
+# Sources
+
+>SDA archive, ANES (American National Elections Study) 
+
+>Source: digital news reports, Analysis: Oxford & Reuters institute 
+
+>https://www.pewresearch.org/journalism/fact-sheet/social-media-and-news-fact-sheet/
+
+
