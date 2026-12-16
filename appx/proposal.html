@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.10.18">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-<title>Appendix A — Proposal – Project Title</title>
+<title>Appendix A — Proposal – How Social media is affecting our political news</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -372,21 +372,6 @@ cookieconsent.run({
   <a href="../appx/case-study.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Case Study</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wa/wa-member1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Member 1 First Name &amp; Last Name Initial</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wa/wa-member2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Member 2 First Name &amp; Last Name Initial</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../wa/wa-member3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Member 3 First Name &amp; Last Name Initial</span></a>
-  </div>
-</li>
       </ul>
 </li>
     </ul>
@@ -437,7 +422,7 @@ cookieconsent.run({
 <details class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-label="1"></a><span class="fu">library</span>(tidyverse)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-label="2"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-label="3"></a><span class="co">#Where do people get their news</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-label="4"></a>mediatypes <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"Comp 112 Data - Sheet1.csv"</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-label="4"></a>mediatypes <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"Sheet1.csv"</span>)</span>
 <span id="cb1-5"><a href="#cb1-5" aria-label="5"></a><span class="fu">head</span>(mediatypes)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output cell-output-stdout">
 <pre><code>  Year  TV News.websites...apps Social...video.networks Radio Print None
@@ -461,7 +446,7 @@ cookieconsent.run({
 6 2025    21        32     19    27</code></pre>
 </div>
 <details class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-label="1"></a><span class="co">#What % of people use social media to get their news by demographic (Pew Research Center)</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-label="2"></a>demrates <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"demrates - Sheet1.csv"</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-label="2"></a>demrates <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"demrates.csv"</span>)</span>
 <span id="cb5-3"><a href="#cb5-3" aria-label="3"></a><span class="fu">head</span>(demrates)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output cell-output-stdout">
 <pre><code>           X Facebook YouTube Instagram TikTok X..Twitter. Reddit
@@ -994,7 +979,7 @@ cookieconsent.run({
 <span id="cb7-27"><a href="#cb7-27" aria-label="25"></a><span class="fu">library</span>(tidyverse)</span>
 <span id="cb7-28"><a href="#cb7-28" aria-label="26"></a></span>
 <span id="cb7-29"><a href="#cb7-29" aria-label="27"></a><span class="co">#Where do people get their news</span></span>
-<span id="cb7-30"><a href="#cb7-30" aria-label="28"></a>mediatypes <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"Comp 112 Data - Sheet1.csv"</span>)</span>
+<span id="cb7-30"><a href="#cb7-30" aria-label="28"></a>mediatypes <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"Sheet1.csv"</span>)</span>
 <span id="cb7-31"><a href="#cb7-31" aria-label="29"></a><span class="fu">head</span>(mediatypes)</span>
 <span id="cb7-32"><a href="#cb7-32" aria-label="30"></a></span>
 <span id="cb7-33"><a href="#cb7-33" aria-label="31"></a><span class="co">#How often do people use social media to get their news (Pew Research Center)</span></span>
@@ -1003,7 +988,7 @@ cookieconsent.run({
 <span id="cb7-36"><a href="#cb7-36" aria-label="34"></a></span>
 <span id="cb7-37"><a href="#cb7-37" aria-label="35"></a></span>
 <span id="cb7-38"><a href="#cb7-38" aria-label="36"></a><span class="co">#What % of people use social media to get their news by demographic (Pew Research Center)</span></span>
-<span id="cb7-39"><a href="#cb7-39" aria-label="37"></a>demrates <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"demrates - Sheet1.csv"</span>)</span>
+<span id="cb7-39"><a href="#cb7-39" aria-label="37"></a>demrates <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"demrates.csv"</span>)</span>
 <span id="cb7-40"><a href="#cb7-40" aria-label="38"></a><span class="fu">head</span>(demrates)</span>
 <span id="cb7-41"><a href="#cb7-41" aria-label="39"></a></span>
 <span id="cb7-42"><a href="#cb7-42" aria-label="40"></a><span class="in">```</span></span>
