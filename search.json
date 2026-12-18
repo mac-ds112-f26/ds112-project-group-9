@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "How Social media is affecting our political news",
     "section": "",
-    "text": "Why does this matter?",
+    "text": "Why does this matter?\nMost frequently, Social media is packaged as short-term content meant to spark emotions rather than retain factual information. Because people go to their apps to find out what’s happening in the world, they are less likely to seek out more information after viewing short posts, since social media is already used as a channel for information across all subjects and interests. While skimming through a political feed, users may think they already know enough after browsing for a while and not seek answers. This results in less objective political knowledge overall. Short-term content may grab a user’s attention, but it may not improve information retention. Even if users do retain the information, the low barrier to entry for social media content means it may not always be factually accurate.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
     ]
@@ -14,7 +14,7 @@
     "href": "index.html#research-questions",
     "title": "How Social media is affecting our political news",
     "section": "Research Questions",
-    "text": "Research Questions\n\nFrom this topic interest, we developed three research questions?\n\n\nWhat platforms are people using the most for news?\nDo different demographics use different platforms?\nHave rate of using social media as a news source changed over time?\nDoes using social media as a news source impact your political knowledge?",
+    "text": "Research Questions\nFrom this topic interest, we developed three research questions?\n\nWhat platforms are people using the most for news?\nDo different demographics use different platforms?\nHave rate of using social media as a news source changed over time?\nDoes using social media as a news source impact your political knowledge?",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
     ]
@@ -24,7 +24,17 @@
     "href": "index.html#usage-across-platforms",
     "title": "How Social media is affecting our political news",
     "section": "Usage Across Platforms",
-    "text": "Usage Across Platforms\n\nTo answer our first two research questions we created a plot to look at the most popular social media platforms and the gender breakdown of usage.\n\n\n\n\n\n\n\n\n\n\nThis graph tells us the amount of usage across three platforms. Facebook, Instagram, and Youtube. As we can see from the graph, Facebook has the most usage, and instagram the least. We hypothesis this because Facebook has been around for a longer period of time, while Instagram has existed the shortest. This can tell us where people turn to to get their news.",
+    "text": "Usage Across Platforms\nTo answer our first two research questions we created a plot to look at the most popular social media platforms and the gender breakdown of usage.\n\n\n\n\n\n\n\n\nThis graph tells us the amount of usage across three platforms. Facebook, Instagram, and Youtube. As we can see from the graph, Facebook has the most usage, and instagram the least. We hypothesis this because Facebook has been around for a longer period of time, while Instagram has existed the shortest. This can tell us where people turn to to get their news.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#linear-regression",
+    "href": "index.html#linear-regression",
+    "title": "How Social media is affecting our political news",
+    "section": "Linear Regression",
+    "text": "Linear Regression\nTo answer our final research question we made a linear regession tlook into the correlation of education level, social media use, and political knowledge.\n\n\nTable 1\n\nControlling for education, revealed a statistically significant negative relationship between the variables, shown by the (2.2e-16) P-value. The negative corelation suggests that respondents who use social media more frequently as a news source tend to score (-0.0115) lower on their political knowledge scores, after accounting for education. The coefficient means that each additional day per week of social media news consumption is associated with an estimated 0.0115-point decrease in political knowledge, holding education constant.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
     ]
