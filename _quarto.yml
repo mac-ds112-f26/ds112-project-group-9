@@ -15,7 +15,6 @@ project:
   #   - "images/*"
 
 
-
 number-depth: 2
 
 
@@ -108,7 +107,7 @@ format:
 
 
 execute:
-  echo: true
+  echo: false
   warning: false
   error: false
   cache: false
