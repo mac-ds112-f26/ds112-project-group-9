@@ -44,8 +44,8 @@ book:
       # footer text
 
   sidebar:
-    title: "Chapters"
-    logo: assets/sidebar-logo.png
+    title: "Lille P and Anna-Lies V"
+    logo: media.png
     logo-alt: "Random negative space illustration"
     collapse-level: 2
     style: "docked"

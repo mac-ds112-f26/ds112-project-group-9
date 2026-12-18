@@ -7,13 +7,13 @@ title: "Report"
 <iframe src="https://docs.google.com/presentation/d/1Wqy1kDxcmmdvOpjuAo7PLuSdvJEDQrlQXgybyQsOC6Y/edit?usp=sharing" frameborder="0" width="100%" height="500" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 
-# Why does this matter? 
+## Why does this matter? 
 
-> Most frequently, Social media is packaged as short-term content meant to spark emotions rather than retain factual information. Because people go to their apps to find out what's happening in the world, they are less likely to seek out more information after viewing short posts, since social media is already used as a channel for information across all subjects and interests. While skimming through a political feed, users may think they already know enough after browsing for a while and not seek answers. This results in less objective political knowledge overall. Short-term content may grab a user's attention, but it may not improve information retention. Even if users do retain the information, the low barrier to entry for social media content means it may not always be factually accurate.
+Most frequently, Social media is packaged as short-term content meant to spark emotions rather than retain factual information. Because people go to their apps to find out what's happening in the world, they are less likely to seek out more information after viewing short posts, since social media is already used as a channel for information across all subjects and interests. While skimming through a political feed, users may think they already know enough after browsing for a while and not seek answers. This results in less objective political knowledge overall. Short-term content may grab a user's attention, but it may not improve information retention. Even if users do retain the information, the low barrier to entry for social media content means it may not always be factually accurate.
 
 ## Research Questions
 
-> From this topic interest, we developed three research questions?
+**From this topic interest, we developed three research questions?**
 
 1. What platforms are people using the most for news?
 
@@ -42,7 +42,7 @@ demrates <- read_csv("appx/demrates.csv")
 ```
 ## Usage Across Platforms
 
-> To answer our first two research questions we created a plot to look at the most popular social media platforms and the gender breakdown of usage.
+To answer our first two research questions we created a plot to look at the most popular social media platforms and the gender breakdown of usage.
 
 
 ```{R}
@@ -67,11 +67,11 @@ demrates |>
   theme_minimal()
 ```
 
->This graph tells us the amount of usage across three platforms. Facebook, Instagram, and Youtube. As we can see from the graph, Facebook has the most usage, and instagram the least. We hypothesis this because Facebook has been around for a longer period of time, while Instagram has existed the shortest. This can tell us where people turn to to get their news. 
+This graph tells us the amount of usage across three platforms. Facebook, Instagram, and Youtube. As we can see from the graph, Facebook has the most usage, and instagram the least. We hypothesis this because Facebook has been around for a longer period of time, while Instagram has existed the shortest. This can tell us where people turn to to get their news. 
 
 # Usage Overtime
 
-> To answer our third research question question we looked at the change in overall usage overtime.
+To answer our third research question question we looked at the change in overall usage overtime.
 
 
 ```{r}
@@ -141,15 +141,15 @@ ggplotly(p, tooltip = "text")
 ```
 
 
-# Linear Regression
+## Linear Regression
 
-> To answer our final research question we made a linear regession t\to look into the correlation of education level, social media use, and political knowledge. 
+To answer our final research question we made a linear regession t\to look into the correlation of education level, social media use, and political knowledge. 
 
-![Table 1](figures/Screenshot 2026-12-16 at 9.36.56 AM.png)
+![Table 1](figures/regression.png)
 
 
 
-> Controlling for education, revealed a statistically significant negative relationship between the variables, shown by the (2.2e-16) P-value. The negative corelation suggests that respondents who use social media more frequently as a news source tend to score (-0.0115) lower on their political knowledge scores, after accounting for education. The coefficient means that each additional day per week of social media news consumption is associated with an estimated 0.0115-point decrease in political knowledge, holding education constant.
+Controlling for education, revealed a statistically significant negative relationship between the variables, shown by the (2.2e-16) P-value. The negative corelation suggests that respondents who use social media more frequently as a news source tend to score (-0.0115) lower on their political knowledge scores, after accounting for education. The coefficient means that each additional day per week of social media news consumption is associated with an estimated 0.0115-point decrease in political knowledge, holding education constant.
 
 # Sources
 
