@@ -20,21 +20,41 @@
     ]
   },
   {
-    "objectID": "index.html#usage-across-platforms",
-    "href": "index.html#usage-across-platforms",
+    "objectID": "index.html#q1-2-usage-across-platforms",
+    "href": "index.html#q1-2-usage-across-platforms",
     "title": "How Social media is affecting our political news",
-    "section": "Usage Across Platforms",
-    "text": "Usage Across Platforms\nTo answer our first two research questions we created a plot to look at the most popular social media platforms and the gender breakdown of usage.\n\n\n\n\n\n\n\n\nThis graph tells us the amount of usage across three platforms. Facebook, Instagram, and Youtube. As we can see from the graph, Facebook has the most usage, and instagram the least. We hypothesis this because Facebook has been around for a longer period of time, while Instagram has existed the shortest. This can tell us where people turn to to get their news.",
+    "section": "Q1-2: Usage Across Platforms",
+    "text": "Q1-2: Usage Across Platforms\nTo answer our first two research questions we created a plot to look at the most popular social media platforms and the gender breakdown of usage.\n\n\n\n\n\n\n\n\nThis graph tells us the amount of usage across three platforms. Facebook, Instagram, and Youtube. As we can see from the graph, Facebook has the most usage, and instagram the least. We hypothesis this because Facebook has been around for a longer period of time, while Instagram has existed the shortest. This can tell us where people turn to to get their news.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
     ]
   },
   {
-    "objectID": "index.html#linear-regression",
-    "href": "index.html#linear-regression",
+    "objectID": "index.html#q4-linear-regression",
+    "href": "index.html#q4-linear-regression",
     "title": "How Social media is affecting our political news",
-    "section": "Linear Regression",
-    "text": "Linear Regression\nTo answer our final research question we made a linear regession tlook into the correlation of education level, social media use, and political knowledge.\n\n\nTable 1\n\nControlling for education, revealed a statistically significant negative relationship between the variables, shown by the (2.2e-16) P-value. The negative corelation suggests that respondents who use social media more frequently as a news source tend to score (-0.0115) lower on their political knowledge scores, after accounting for education. The coefficient means that each additional day per week of social media news consumption is associated with an estimated 0.0115-point decrease in political knowledge, holding education constant.",
+    "section": "Q4: Linear Regression",
+    "text": "Q4: Linear Regression\nTo answer our final research question we made a linear regession tlook into the correlation of education level, social media use, and political knowledge.\n\n\nTable 1\n\nControlling for education, revealed a statistically significant negative relationship between the variables, shown by the (2.2e-16) P-value. The negative corelation suggests that respondents who use social media more frequently as a news source tend to score (-0.0115) lower on their political knowledge scores, after accounting for education. The coefficient means that each additional day per week of social media news consumption is associated with an estimated 0.0115-point decrease in political knowledge, holding education constant.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#limitations-and-future-work",
+    "href": "index.html#limitations-and-future-work",
+    "title": "How Social media is affecting our political news",
+    "section": "Limitations and Future Work",
+    "text": "Limitations and Future Work\nThe main limitation of this project is the limited data set used. This data set only recorded usage rates beginning in 2021. Future work should tey finding datasets with larger recording timelines and look at usage rates across demographics.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#sources",
+    "href": "index.html#sources",
+    "title": "How Social media is affecting our political news",
+    "section": "Sources",
+    "text": "Sources\nSDA archive - ANES\nDigital News Report 2026\nSocial Media Fact Sheet",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Report</span>"
     ]
